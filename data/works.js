@@ -1,0 +1,84 @@
+// 作品数据：复制任意一条记录，修改字段并把素材放进对应 media/<slug>/ 目录即可。
+// 视频使用 videos 数组，一个作品可挂多个 Demo；images 为海报/截图；pdf 为拆解案文档。
+window.WORKS = [
+  {
+    id: "ar-01",
+    slug: "ar-demo",
+    index: "01",
+    category: "AR",
+    title: "AR 空间交互 Demo",
+    summary:
+      "AR程序设计，包含设计说明与演示demo，展示APP核心功能、交互流程与视觉效果。",
+    role: "交互设计 / 原型开发",
+    year: "2026",
+    tools: ["Unity", "ARKit", "Figma"],
+    cover: "assets/ar-cover.jpg",
+    videos: [
+      {
+        label: "Demo 1",
+        src: "media/ar-demo/demo.mp4",
+        poster: "assets/ar-cover.jpg",
+        galleryIndex: 0,
+      },
+      {
+        label: "Demo 2",
+        src: "media/ar-demo/demo2.mp4",
+        poster: "assets/ar-preview-2.jpg",
+        galleryIndex: 1,
+      },
+      {
+        label: "Demo 3",
+        src: "media/ar-demo/demo3.mp4",
+        poster: "assets/ar-preview-3.jpg",
+        galleryIndex: 2,
+      },
+    ],
+    images: [
+      { src: "assets/ar-poster-1.jpg", caption: "Demo 1 长图" },
+      { src: "assets/ar-poster-2.jpg", caption: "Demo 2 长图" },
+      { src: "assets/ar-poster-3.jpg", caption: "Demo 3 长图" },
+    ],
+    pdf: null,
+    sizeNote: "已压缩为 H.264 1080p，在线播放更流畅",
+  },
+  {
+    id: "other-01",
+    slug: "aigc-animation",
+    index: "02",
+    category: "其他",
+    title: "AIGC 动画概念片",
+    summary: "AIGC工具运用实例，旨在练习生成式AI及视听语言的运用，探索其在视觉表达与内容创作中的可能性。",
+    role: "AIGC / 动画方向",
+    year: "2026",
+    tools: ["AIGC", "视频生成"],
+    cover: "assets/aigc-cover.jpg",
+    videos: [
+      {
+        label: "概念片",
+        src: "media/other/AIGC Animation concept film/Animation.mp4",
+        poster: "assets/aigc-cover.jpg",
+      },
+    ],
+    images: [],
+    pdf: null,
+    sizeNote: "已压缩为 H.264 1080p，在线播放更流畅",
+  },
+  {
+    id: "other-02",
+    slug: "ip-toy-design",
+    index: "03",
+    category: "其他",
+    title: "IP 潮玩设计",
+    summary: "IP 角色与潮玩视觉设计，包含角色造型与物料呈现。",
+    role: "IP / 视觉设计",
+    year: "2026",
+    tools: ["三维建模", "视觉设计"],
+    cover: "assets/ip-cover.jpg",
+    videos: [],
+    images: [
+      { src: "assets/ip-long.jpg", caption: "IP 潮玩设计 · 长图" },
+      { src: "assets/ip-cover.jpg", caption: "IP 潮玩设计 · 主视觉" },
+    ],
+    pdf: null,
+  },
+];
